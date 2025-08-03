@@ -1,48 +1,74 @@
 # BÜRGERbus VAIhingen - Wir fahren für Vaihingen
 
-## Navigation
+*aus Petras [Word-Tabelle](https://docs.google.com/document/d/1CWJCGoTIiCzokzXY_7Hy_U-CHUjhPAd_?rtpof=true&usp=drive_fs) und [Textvorschlägen](https://docs.google.com/document/d/1TnITl2kRAsR3oyrZf1iH4P0b1nCeFar7?rtpof=true&usp=drive_fs)*
 
-+ Bürgerbus
-  + Fahrpläne
-  + Routen
-  + Fahrpreise
-  + Ausstattung
-  + Fahrer werden
-+ Verein
-  + Ziele
-  + Mitglied werden
-+ Aktuelles
-  + Newsliste
-  + Archiv
-+ Kontakt
+## Navigation *??*
 
-## Hauptbereich
++ Fahrplan
++ Fahrtrouten
++ Fragen + Antworten
++ [Aktuelles](#aktuelles)
++ [Unterstützen](#unterstützen)
++ Spenden
++ Sponsoring
 
-### Card_1: Fahrtrouten
-### Card_2: Fahrpreise
-### Card_3: Innenausstattung
+## Bürgerbus
 
-## New-Bereich
+Text: Bürgerbus
 
-### Aktuellste Nachrichten
++ Fahrplan
++ Fahrtrouten
++ Beförderungsbedingungen
++ Fragen + Antworten
 
-*Liste von Blogartikeln*
+## Unterstützen
 
-## Sponsoren (Karussel)
+Text: Unterstützen
 
-*Liste der Sponsoren scrollt horizontal*
++ Spenden
++ Fahrer werden
++ Mitarbeiten
++ Sponsor werden
+
+## Verein
+
++ Ziele
++ Vorstand
++ Chronik
++ Mitglied werden
++ Satzung
+
+## Aktuelles
+
++ News
++ Archiv (pro Jahr)
+
+## Kontakt
+
++ Kontaktformular
++ Newsletter-Anmeldung
+
+> *Das Kontaktformular sollte ein Auswahlmenü für verschiedene Anliegen > bieten:*
+> 
+> + Allgemein
+> + Fahrer werden
+> + Sponsor werden
+> + Mitarbeiten
+> + Mitglied werden
+> + Newsletter abonnieren
+> 
+> *Ggf. kann sich das Formular der gewählten Option anpassen.*
 
 ## Footer
 
-+ Kontakt
-  + Adresse + Email
-+ Rechtliches
-  + Beförderungsbedingungen
-  + Satzun
-  + Impressum
-  + Datenschutz
-+ Weitere Infos
-  + FAQ
-  + Chronik
-  + Partner
-  + proBürgerbus
++ Kontaktdaten
++ Fahrplan
++ Fahrtrouten
++ Beförderungsbedingungen
++ Fragen + Antworten
++ Herunterladen *Was?*
++ Spenden
++ Unterstützen
++ Fahrer werden
++ Impressum
++ Datenschutz

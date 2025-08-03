@@ -2,94 +2,47 @@
 
 ## Navigation
 
-*???*
++ Bürgerbus
+  + Fahrpläne
+  + Routen
+  + Fahrpreise
+  + Ausstattung
+  + Fahrer werden
++ Verein
+  + Ziele
+  + Mitglied werden
++ Aktuelles
+  + Newsliste
+  + Archiv
++ Kontakt
 
-+ Fahrplan
-+ Fahrtrouten
-+ Fragen + Antworten
-+ [Aktuelles](#aktuelles)
-+ [Unterstützen](#unterstützen)
-+ Spenden
-+ Sponsoring
+## Hauptbereich
 
-## Cards -> Teaser + Link
+### Card_1: Fahrtrouten
+### Card_2: Fahrpreise
+### Card_3: Innenausstattung
 
-### Fahrplan
+## New-Bereich
 
-Bild "Haltestelle" - Wann fährt der Vaihinger Bürgerbus?
-Der Bürgerbus fährt immer donnerstags (außer an Feiertagen) zwischen 8 und 17 Uhr [--> Fahrplan](fahrplan.md)
+### Aktuellste Nachrichten
 
-### Fahrtrouten
+*Liste von Blogartikeln*
 
-Bild "Routenplan" - Wo fährt der Vaihinger Bürgerbus?
-Der Bürgerbus bedient aktuell vier Bereiche der Kernstadt: Altstadt, Fuchsloch (Linie C), Wolfsberg (Linie B), und das Viertel zwischen Hans-Krieg-Straße und Gerokstraße (Linie A). [--> Routen](routen.md)
+## Sponsoren (Karussel)
 
-### Fragen und Antworten
-Symbolbild "FAQ" - Sie fragen? Wir antworten.
-*Anfang der FAQ-Seite als Teaser* [--> Fragen+Antworten](fragen+antworten.md)
-
-### Aktuelles
-
-Bild von jüngstem Blogeintrag (generisches Platzhalterbild falls kein Bild im Blogartikel) - *Überschrift vom Artikel, Anfang des Artikels* [--> Blogartikel](aktuelles.md) *oder Seite "Aktuelles"*
-
-
-## Bürgerbus
-
-Text: Bürgerbus
-
-+ Fahrplan
-+ Fahrtrouten
-+ Beförderungsbedingungen
-+ Fragen + Antworten
-
-## Unterstützen
-
-Text: Unterstützen
-
-+ Spenden
-+ Fahrer werden
-+ Mitarbeiten
-+ Sponsor werden
-
-## Verein
-
-+ Ziele
-+ Vorstand
-+ Chronik
-+ Mitglied werden
-+ Satzung
-
-## Aktuelles
-
-+ News
-+ Archiv (pro Jahr)
-
-## Kontakt
-
-+ Kontaktformular
-+ Newsletter-Anmeldung
-
-> *Das Kontaktformular sollte ein Auswahlmenü für verschiedene Anliegen > bieten:*
-> 
-> + Allgemein
-> + Fahrer werden
-> + Sponsor werden
-> + Mitarbeiten
-> + Mitglied werden
-> + Newsletter abonnieren
-> 
-> *Ggf. kann sich das Formular der gewählten Option anpassen.*
+*Liste der Sponsoren scrollt horizontal*
 
 ## Footer
 
-+ Kontaktdaten
-+ Fahrplan
-+ Fahrtrouten
-+ Beförderungsbedingungen
-+ Fragen + Antworten
-+ Herunterladen *Was?*
-+ Spenden
-+ Unterstützen
-+ Fahrer werden
-+ Impressum
-+ Datenschutz
++ Kontakt
+  + Adresse + Email
++ Rechtliches
+  + Beförderungsbedingungen
+  + Satzun
+  + Impressum
+  + Datenschutz
++ Weitere Infos
+  + FAQ
+  + Chronik
+  + Partner
+  + proBürgerbus

@@ -1,8 +1,10 @@
 # BÜRGERbus VAIhingen - Wir fahren für Vaihingen
 
-*aus Petras [Word-Tabelle](https://docs.google.com/document/d/1CWJCGoTIiCzokzXY_7Hy_U-CHUjhPAd_?rtpof=true&usp=drive_fs) und [Textvorschlägen](https://docs.google.com/document/d/1TnITl2kRAsR3oyrZf1iH4P0b1nCeFar7?rtpof=true&usp=drive_fs)*
+*Erste Text- und Designelemente aus Petras [Textvorschlägen](https://docs.google.com/document/d/1TnITl2kRAsR3oyrZf1iH4P0b1nCeFar7?rtpof=true&usp=drive_fs) eingearbeitet (WIP)*
 
-## Navigation *??*
+# BÜRGERbus VAIhingen - Wir fahren für Vaihingen
+
+## Navigation *???*
 
 + Fahrplan
 + Fahrtrouten
@@ -11,6 +13,32 @@
 + [Unterstützen](#unterstützen)
 + Spenden
 + Sponsoring
+
+## Cards -> Teaser + Link
+
+### Fahrplan
+
+Bild "Haltestelle" - Wann fährt der Vaihinger Bürgerbus?
+Der Bürgerbus fährt immer donnerstags (außer an Feiertagen) zwischen 8 und 17 Uhr [--> Fahrplan](fahrplan.md)
+
+### Fahrtrouten
+
+Bild "Routenplan" - Wo fährt der Vaihinger Bürgerbus?
+Der Bürgerbus bedient aktuell vier Bereiche der Kernstadt: Altstadt, Fuchsloch (Linie C), Wolfsberg (Linie B), und das Viertel zwischen Hans-Krieg-Straße und Gerokstraße (Linie A). [--> Routen](routen.md)
+
+### Fragen und Antworten
+Symbolbild "FAQ" - Sie fragen? Wir antworten.
+*Anfang der FAQ-Seite als Teaser* [--> Fragen+Antworten](fragen+antworten.md)
+
+### Aktuelles
+
+Bild von jüngstem Blogeintrag (generisches Platzhalterbild falls kein Bild im Blogartikel) - *Überschrift vom Artikel, Anfang des Artikels* [--> Blogartikel](aktuelles.md) *oder Seite "Aktuelles"*
+
+---
+
+*vorläufiges Ende der Ergänzungen*
+
+---
 
 ## Bürgerbus
 

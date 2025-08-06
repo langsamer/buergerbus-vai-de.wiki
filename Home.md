@@ -2,8 +2,6 @@
 
 *Erste Text- und Designelemente aus Petras [Textvorschlägen](https://docs.google.com/document/d/1TnITl2kRAsR3oyrZf1iH4P0b1nCeFar7?rtpof=true&usp=drive_fs) eingearbeitet (WIP)*
 
-# BÜRGERbus VAIhingen - Wir fahren für Vaihingen
-
 ## Navigation *???*
 
 + Fahrplan
@@ -33,6 +31,23 @@ Symbolbild "FAQ" - Sie fragen? Wir antworten.
 ### Aktuelles
 
 Bild von jüngstem Blogeintrag (generisches Platzhalterbild falls kein Bild im Blogartikel) - *Überschrift vom Artikel, Anfang des Artikels* [--> Blogartikel](aktuelles.md) *oder Seite "Aktuelles"*
+
+### Unterstützen
+
+Bild von Menschen, die den Bürgerbus nutzen.
+
+Wie können Sie den Vaihinger Bürgerbus unterstützen ... [--> Seite "Unterstützen"](unterstuetzen.md)
+
+### Spenden
+
+Grafik "Spenden"
+
+Helfen Sie, dass der Bürgerbus nicht in die roten Zahlen fährt!
+Der Vaihinger Bürgerbus finanziert sich zum größten Teil durch Spenden und Sponsoring [--> Seite S+S](s+s.md)
+
+### Sponsoring
+
+*laufendes Banner unten*
 
 ---
 

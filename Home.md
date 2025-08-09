@@ -40,10 +40,10 @@ Wie können Sie den Vaihinger Bürgerbus unterstützen ... [--> Seite "Unterstü
 
 ### Spenden
 
-Grafik "Spenden"
+![Spardose](./bilder/Spenden%20(4).jpg)
 
 Helfen Sie, dass der Bürgerbus nicht in die roten Zahlen fährt!
-Der Vaihinger Bürgerbus finanziert sich zum größten Teil durch Spenden und Sponsoring [--> Seite S+S](s+s)
+Der Vaihinger Bürgerbus finanziert sich zum größten Teil durch [Spenden und Sponsoring](unterstuetzen)
 
 ### Sponsoren
 

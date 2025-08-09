@@ -22,28 +22,28 @@ Der Bürgerbus fährt immer donnerstags (außer an Feiertagen) zwischen 8 und 17
 ### Fahrtrouten
 
 Bild "Routenplan" - Wo fährt der Vaihinger Bürgerbus?
-Der Bürgerbus bedient aktuell vier Bereiche der Kernstadt: Altstadt, Fuchsloch (Linie C), Wolfsberg (Linie B), und das Viertel zwischen Hans-Krieg-Straße und Gerokstraße (Linie A). [--> Routen](routen.md)
+Der Bürgerbus bedient aktuell vier Bereiche der Kernstadt: Altstadt, Fuchsloch (Linie C), Wolfsberg (Linie B), und das Viertel zwischen Hans-Krieg-Straße und Gerokstraße (Linie A). [--> Routen](routen)
 
 ### Fragen und Antworten
 Symbolbild "FAQ" - Sie fragen? Wir antworten.
-*Anfang der FAQ-Seite als Teaser* [--> Fragen+Antworten](fragen+antworten.md)
+*Anfang der FAQ-Seite als Teaser* [--> Fragen+Antworten](fragen+antworten)
 
 ### Aktuelles
 
-Bild von jüngstem Blogeintrag (generisches Platzhalterbild falls kein Bild im Blogartikel) - *Überschrift vom Artikel, Anfang des Artikels* [--> Blogartikel](aktuelles.md) *oder Seite "Aktuelles"*
+Bild von jüngstem Blogeintrag (generisches Platzhalterbild falls kein Bild im Blogartikel) - *Überschrift vom Artikel, Anfang des Artikels* [--> Blogartikel](aktuelles) *oder Seite "Aktuelles"*
 
 ### Unterstützen
 
 Bild von Menschen, die den Bürgerbus nutzen.
 
-Wie können Sie den Vaihinger Bürgerbus unterstützen ... [--> Seite "Unterstützen"](unterstuetzen.md)
+Wie können Sie den Vaihinger Bürgerbus unterstützen ... [--> Seite "Unterstützen"](unterstuetzen)
 
 ### Spenden
 
 Grafik "Spenden"
 
 Helfen Sie, dass der Bürgerbus nicht in die roten Zahlen fährt!
-Der Vaihinger Bürgerbus finanziert sich zum größten Teil durch Spenden und Sponsoring [--> Seite S+S](s+s.md)
+Der Vaihinger Bürgerbus finanziert sich zum größten Teil durch Spenden und Sponsoring [--> Seite S+S](s+s)
 
 ### Sponsoren
 

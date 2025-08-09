@@ -11,7 +11,7 @@ Künftig wird der Vaihinger Bürgerbus donnerstags in der Kernstadt 3 Routen anb
 
 „Unser Angebot ist auf hilfebedürftige Personen ausgerichtet, aber wir schließen niemanden aus, solange Platz im Bus ist“, erklärt der Vereinsvorsitzende Dr. Malte Plath.
 
-Ausbaustufen für die nördlichen + südlichen Stadtteile sind seitens des Vereins Bürgerbus Vaihingen in Planung [-> Ziele](ziele.md) und werden Zug-um-Zug mittels Spenden [-> Spenden](spenden.md)) und Sponsorenunterstützung umgesetzt.
+Ausbaustufen für die nördlichen + südlichen Stadtteile sind seitens des Vereins Bürgerbus Vaihingen in Planung [-> Ziele](ziele) und werden Zug-um-Zug mittels Spenden [-> Spenden](spenden)) und Sponsorenunterstützung umgesetzt.
 
 Das Vaihinger Bürgerbusprojekt wird verwaltungsseitig von Schirmherr OB Uwe Skrzypek nach Kräften unterstützt. Das hat den frühen Start des Bürgerbusses nach nur einem Jahr Planung sehr begünstigt. Dafür sagen wir: Danke!
 

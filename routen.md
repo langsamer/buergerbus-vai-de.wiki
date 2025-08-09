@@ -13,8 +13,8 @@ Zur Zeit fährt der Vaihinger Bürgebus nur in der Kernstadt Vaihingen.  Eine Au
 ### Andere Ortsteile
 
 In Zukunft wollen wir ein Angebot für alle Vaihinger Ortsteile, von Gündelbach bis Riet, anbieten.
-Das ist erst möglich, wenn wir einen eigenen Bus haben.  Dafür sind wir auf [Spenden](spenden.md) angewiesen!
+Das ist erst möglich, wenn wir einen eigenen Bus haben.  Dafür sind wir auf [Spenden](spenden) angewiesen!
 
 ---
 
-*evtl.* Link zu [Fahrer werden](fahrer-werden.md)
+*evtl.* Link zu [Fahrer werden](fahrer-werden)

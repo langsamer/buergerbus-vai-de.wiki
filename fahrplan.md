@@ -10,4 +10,4 @@ Der Bürgerbus fährt jeden **Donnerstag** (außer an Feiertagen) von 8 - 17 Uhr
 
 [herunterladen](./bilder/Gesamtfahrplan_Kernstadt_2025-06-16.pdf)
 
-Den [Routenplan](routen.md) finden Sie [hier](routen.md)
+Den [Routenplan](routen) finden Sie [hier](routen)

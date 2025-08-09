@@ -17,7 +17,7 @@
 ### Fahrplan
 
 Bild "Haltestelle" - Wann fährt der Vaihinger Bürgerbus?
-Der Bürgerbus fährt immer donnerstags (außer an Feiertagen) zwischen 8 und 17 Uhr [--> Fahrplan](fahrplan1.md)
+Der Bürgerbus fährt immer donnerstags (außer an Feiertagen) zwischen 8 und 17 Uhr [--> Fahrplan](fahrplan.md)
 
 ### Fahrtrouten
 

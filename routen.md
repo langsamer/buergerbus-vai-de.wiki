@@ -17,4 +17,5 @@ Das ist erst möglich, wenn wir einen eigenen Bus haben.  Dafür sind wir auf [S
 
 ---
 
-*evtl.* Link zu [Fahrer werden](fahrer-werden)
+*evtl.*
+[![Fahrer werden](./bilder/Fahrt-Allee-klein.jpg)](fahrer-werden)

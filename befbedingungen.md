@@ -1,6 +1,6 @@
 # Beförderungsbedingungen
 
-![Bild](Einstieg-klein.jpg) Leute beim Einsteigen
+![Bild](./bilder/Einstieg-klein.jpg) Leute beim Einsteigen
 
 Der Bürgerbus ist ein kostenloses Angebot des Vereins Bürgerbus Vaihingen, das den öffentlichen Personennahverkehr (ÖPNV) in der Kernstadt und in den Stadtteilen Vaihingens ergänzt. Bei Linienbusbetrieb kann man den Bürgerbus ohne Voranmeldung nutzen. Bei Rufverkehr ist der Bürgerbus individuell nutzbar, wird aber kein Taxi-Ersatz sein (in Planung). Die ehrenamtlichen Fahrerinnen und Fahrer des Vaihinger Bürgerbusses sind vielfältig geschult und verfügen alle über einen amtlichen Personenbeförderungsschein. Sie üben während der Fahrt das Hausrecht aus. Im Bedarfsfall entscheiden sie über den Ausschluss von Personen, Tieren oder Sachen. Die Fahrer und Fahrerinnen helfen den Fahrgästen bei Bedarf gerne beim Ein- und Aussteigen und beantworten ihre Fragen.
 

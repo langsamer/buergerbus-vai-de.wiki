@@ -45,3 +45,12 @@ Formular:
 + Postadresse
 + Telefonnummer
 
+## Mitglied werden
+
+Formular:
++ Name
++ E-Mail-Adresse
++ (optional) Text
++ Ortsteil
++ Postadresse
++ Telefonnummer

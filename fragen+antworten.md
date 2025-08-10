@@ -8,7 +8,7 @@ Der Vaihinger Bürgerbus ist ein kostenloses Angebot des Vereins Bürgerbus Vaih
 
 ## Kann ich einen Rollator oder Rollstuhl mitnehmen?
 Rollatoren und Rollstühle werden befördert, soweit der für einen sicheren Transport vorgesehene Platz ausreicht. Menschen, die fest im Rollstuhl sitzen, können allerdings aus technischen Gründen nicht befördert werden.
-Rollstuhlfahrer, die aus eigener Kraft einen Sitzplatz einnehmen können und sich anschnallen nehmen wir gerne mit.
+Rollstuhlfahrer, die aus eigener Kraft einen Sitzplatz einnehmen können, nehmen wir gerne mit.
 
 ## Kann ich ein Haustier mitnehmen?
 Hunde können unter Aufsicht mitgenommen werden, sonstige Haustiere in geeigneten Behältnissen.

@@ -10,6 +10,8 @@ Insbesondere kurze Wege zu den einzelnen Haltestellen zeichnen dabei das Bürger
 + [Satzung](Satzung.pdf)
 + [Mitglied werden](../kontakt#mitglied-werden)
 
+---
+
 *GRAFIK Handshake*
 + Möchten Sie für das Bürgerbus-Projekt [spenden](../spenden)?
 + Möchten Sie das Bürgerbus-Projekt ehrenamtlich [unterstützen](../mitmachen)?

@@ -50,10 +50,7 @@ Der Vaihinger Bürgerbus finanziert sich zum größten Teil durch [Spenden und S
 *laufendes Banner unten*
 
 ---
-
-*vorläufiges Ende der Ergänzungen*
-
----
+# MENÜ
 
 ## Bürgerbus
 
@@ -75,11 +72,11 @@ Text: Unterstützen
 
 ## Verein
 
-+ Ziele
-+ Vorstand
-+ Chronik
-+ Mitglied werden
-+ Satzung
++ [Ziele](./Verein/ziele)
++ [Vorstand](./Verein/vorstand)
++ [Chronik](./Verein/chronik)
++ [Mitglied werden](kontakt#mitglied-werden)
++ [Satzung](./assets/Satzung_BürgerbusVaihingen_2025-02-17.pdf)
 
 ## Aktuelles
 
@@ -88,8 +85,8 @@ Text: Unterstützen
 
 ## Kontakt
 
-+ Kontaktformular
-+ Newsletter-Anmeldung
++ [Kontaktformular](kontakt#allgemeine-anfrage)
++ [Newsletter-Anmeldung](kontakt#newsletter)
 
 > *Das Kontaktformular sollte ein Auswahlmenü für verschiedene Anliegen > bieten:*
 > 

@@ -110,5 +110,5 @@ Text: Unterstützen
 + Spenden
 + Unterstützen
 + Fahrer werden
-+ Impressum
-+ Datenschutz
++ [Impressum](impressum)
++ [Datenschutz](datenschutz)

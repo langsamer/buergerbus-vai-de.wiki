@@ -6,8 +6,8 @@ Bild: Haltestelle Bürgerbus
 
 Der Bürgerbus fährt jeden **Donnerstag** (außer an Feiertagen) von 8 - 17 Uhr nach folgendem Fahrplan
 
-![Gesamtfahrplan](./bilder/Gesamtfahrplan_farbe.png)
+![Gesamtfahrplan](./assets/Gesamtfahrplan_farbe.png)
 
-[herunterladen](./bilder/Gesamtfahrplan_Kernstadt_2025-06-16.pdf)
+[herunterladen](./assets/Gesamtfahrplan_Kernstadt_2025-06-16.pdf)
 
 Den [Routenplan](routen) finden Sie [hier](routen)

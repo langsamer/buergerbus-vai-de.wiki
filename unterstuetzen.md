@@ -32,8 +32,7 @@ Nach dem Sommer 2025 möchten wir weitere Fahrerinnen und Fahrer auf das Fahren 
 ### [Spenden](spenden)
 Man kann sich auch finanziell engagieren. Der laufende Bürgerbus-Betrieb und die Anschaffung eines eigenen gebrauchten Niederflurbusses verschlingen eine Menge Geld.
 ### [Sponsor werden](kontakt#sponsor-werden)
-Unternehmen, Vereinen oder Institutionen bieten wir vielfältige Möglichkeiten an, ihr finanzielles Bürgerbus-Sozial-Engagement mit einem werblichen Auftritt zu verbinden.
-DOWNLOAD
-Sponsorenmappe.pdf
+Unternehmen, Vereinen oder Institutionen bieten wir vielfältige Möglichkeiten an, ihr finanzielles Bürgerbus-Sozial-Engagement mit einem werblichen Auftritt zu verbinden.  
+[Sponsorenmappe](./assets/2025_03_10_Buergerbus_Infomappe.pdf)
 ### [Mitglied werden](kontakt#mitglied-werden)
 Wenn Sie auch inhaltlich im Vaihinger Bürgerbusverein mitsprechen und mitentscheiden wollen, dann werden Sie doch einfach Mitglied bei uns.

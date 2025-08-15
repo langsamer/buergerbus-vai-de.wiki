@@ -2,17 +2,33 @@
 
 *Erste Text- und Designelemente aus Petras [Textvorschlägen](https://docs.google.com/document/d/1TnITl2kRAsR3oyrZf1iH4P0b1nCeFar7?rtpof=true&usp=drive_fs) eingearbeitet (WIP)*
 
-## Navigation *???*
+*Struktur angelehnt an Petras [neuen Vorschlag](https://docs.google.com/document/d/1R3wtik73-UJfuTpSI8DHzqX5XD0o6qtT?rtpof=true&usp=drive_fs)*
 
-+ Fahrplan
-+ Fahrtrouten
-+ Fragen + Antworten
-+ [Aktuelles](#aktuelles)
-+ [Unterstützen](#unterstützen)
-+ Spenden
-+ Sponsoring
+## Menü
 
-## Cards -> Teaser + Link
+
+Start | Fahren    | Mitmachen | Spenden | Aktuelles   | Kontakt |
+------|-----------|-----------|---------|-------------|---------|
+|     | Routen    | Mitglied werden |   | Neuigkeiten 
+|     | Fahrpläne | Fahrer werden   |   | Archiv
+|     |           | Sponsor werden  |   | 
+
+Die Links für das Menü:
+* [Start](Home)
+* [Fahren](fahren) **
+* [Routen](routen)
+* [Fahrpläne](fahrplan)
+* [Mitmachen](unterstuetzen) *Titel überlegen*
+* [Mitglied werden](mitglied-werden) **
+* [Fahrer werden](fahrer-werden)
+* [Sponsor werden](sponsoring)
+* [Spenden](spenden)
+* [Aktuelles](aktuelles)
+* [Archiv](archiv) **
+* [Kontakt](kontakt)
+
+
+## Hauptteil der Seite: Cards -> Teaser + Link
 
 ### Fahrplan
 

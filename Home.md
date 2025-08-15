@@ -16,32 +16,38 @@ Start | Fahren    | Mitmachen | Spenden | Aktuelles   | Kontakt |
 Die Links für das Menü:
 * [Start](Home)
 * [Fahren](fahren) **
-* [Routen](routen-kernstadt)
-* [Fahrpläne](fahrplan-kernstadt)
+  * [Routen](routen-kernstadt)
+  * [Fahrpläne](fahrplan-kernstadt)
 * [Mitmachen](unterstuetzen) *Titel überlegen*
-* [Mitglied werden](mitglied-werden) **
-* [Fahrer werden](fahrer-werden)
-* [Sponsor werden](sponsoring)
+  * [Mitglied werden](mitglied-werden) **
+  * [Fahrer werden](fahrer-werden)
+  * [Sponsor werden](sponsoring)
 * [Spenden](spenden)
 * [Aktuelles](aktuelles)
-* [Archiv](archiv) **
+  * [Neuigkeiten](News)
+  * [Archiv](archiv) **
 * [Kontakt](kontakt)
 
 
 ## Hauptteil der Seite: Cards -> Teaser + Link
 
 ### Fahrplan
+*hier müssen wir noch überlegen, wie das für die verschiedenen Betriebstage und Gebiete geeignet bleibt*
 
-Bild "Haltestelle" - Wann fährt der Vaihinger Bürgerbus?
+Bild "Haltestelle" - Wann fährt der Vaihinger Bürgerbus?  
 Der Bürgerbus fährt immer donnerstags (außer an Feiertagen) zwischen 8 und 17 Uhr [--> Fahrplan](fahrplan-kernstadt)
 
 ### Fahrtrouten
+*hier müssen wir noch überlegen, wie das für die verschiedenen Betriebstage und Gebiete geeignet bleibt*
 
-Bild "Routenplan" - Wo fährt der Vaihinger Bürgerbus?
+Bild "Routenplan" - Wo fährt der Vaihinger Bürgerbus?  
 Der Bürgerbus bedient aktuell vier Bereiche der Kernstadt: Altstadt, Fuchsloch (Linie C), Wolfsberg (Linie B), und das Viertel zwischen Hans-Krieg-Straße und Gerokstraße (Linie A). [--> Routen](routen-kernstadt)
 
+> *Vorschlag:* Eine Kachel für "Fahren", die die verschiedenen Gebiete und Tage auflistet und jeweils zu Routen- und Fahrplan verlinkt.
+> Die Kachel kann anfangs den Text und Link von "Fahrplan" übernehmen oder eine Kombination von "Fahrplan" und "Fahrtrouten".
+
 ### Fragen und Antworten
-Symbolbild "FAQ" - Sie fragen? Wir antworten.
+Symbolbild "FAQ" - Sie fragen? Wir antworten.  
 *Anfang der FAQ-Seite als Teaser* [--> Fragen+Antworten](fragen+antworten)
 
 ### Aktuelles
@@ -61,9 +67,25 @@ Wie können Sie den Vaihinger Bürgerbus unterstützen ... [--> Seite "Unterstü
 Helfen Sie, dass der Bürgerbus nicht in die roten Zahlen fährt!
 Der Vaihinger Bürgerbus finanziert sich zum größten Teil durch [Spenden und Sponsoring](unterstuetzen)
 
-### Sponsoren
+### Unsere Sponsoren
 
 *laufendes Banner unten*
+
+## Footer
+
++ Kontaktdaten
++ Fahrplan
++ Fahrtrouten
++ Beförderungsbedingungen
++ Fragen + Antworten
++ Herunterladen *Was?*
++ Spenden
++ Unterstützen
++ Fahrer werden
++ [Impressum](impressum)
++ [Datenschutz](datenschutz)
+
+---
 
 ---
 # MENÜ

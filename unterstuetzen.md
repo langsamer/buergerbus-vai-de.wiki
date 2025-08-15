@@ -8,7 +8,8 @@
 1. [Spenden](spenden)
 2. [Sponsor:in werden](sponsoring)
 3. [Mitarbeiten](mitmachen)
-4. [Fahrer:in werden](fahrer-werden)
+5. [Fahrer:in werden](fahrer-werden)
+6. [Mitglied werden](mitglied-werden)
 
 ... und natürlich weitersagen, dass es den Bürgerbus für Vaihingen gibt!
 

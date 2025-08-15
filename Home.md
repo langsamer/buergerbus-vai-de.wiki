@@ -16,8 +16,8 @@ Start | Fahren    | Mitmachen | Spenden | Aktuelles   | Kontakt |
 Die Links für das Menü:
 * [Start](Home)
 * [Fahren](fahren) **
-* [Routen](routen)
-* [Fahrpläne](fahrplan)
+* [Routen](routen-kernstadt)
+* [Fahrpläne](fahrplan-kernstadt)
 * [Mitmachen](unterstuetzen) *Titel überlegen*
 * [Mitglied werden](mitglied-werden) **
 * [Fahrer werden](fahrer-werden)
@@ -33,12 +33,12 @@ Die Links für das Menü:
 ### Fahrplan
 
 Bild "Haltestelle" - Wann fährt der Vaihinger Bürgerbus?
-Der Bürgerbus fährt immer donnerstags (außer an Feiertagen) zwischen 8 und 17 Uhr [--> Fahrplan](fahrplan)
+Der Bürgerbus fährt immer donnerstags (außer an Feiertagen) zwischen 8 und 17 Uhr [--> Fahrplan](fahrplan-kernstadt)
 
 ### Fahrtrouten
 
 Bild "Routenplan" - Wo fährt der Vaihinger Bürgerbus?
-Der Bürgerbus bedient aktuell vier Bereiche der Kernstadt: Altstadt, Fuchsloch (Linie C), Wolfsberg (Linie B), und das Viertel zwischen Hans-Krieg-Straße und Gerokstraße (Linie A). [--> Routen](routen)
+Der Bürgerbus bedient aktuell vier Bereiche der Kernstadt: Altstadt, Fuchsloch (Linie C), Wolfsberg (Linie B), und das Viertel zwischen Hans-Krieg-Straße und Gerokstraße (Linie A). [--> Routen](routen-kernstadt)
 
 ### Fragen und Antworten
 Symbolbild "FAQ" - Sie fragen? Wir antworten.
